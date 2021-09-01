@@ -19,26 +19,10 @@ Contact <a href="mailto:anakin@seeingstones.cn">anakin@seeingstones.cn</a> for l
 
 <h1 align=Center>------Index 索引------</h1>
 <p align=center>
-<a href="Overview">Overview 概述</a><br>
-<a href="Features">Features 特性</a><br>
-<a href="Concepts">Concepts 概念</a><br>
-<a href="Components">Components & nuget 组件以及nuget</a><br>
-<a href="Whitepaper">Whitepaper 白皮书下载</a><br>
+<a href="Contents/Overview">Overview 概述</a><br>
+<a href="Contents/Features">Features 特性</a><br>
+<a href="Contents/Concepts">Concepts 概念</a><br>
+<a href="Contents/Components">Components & nuget 组件以及nuget</a><br>
+<a href="Contents/Whitepaper">Whitepaper 白皮书下载</a><br>
 </p>
 
-<p><font size=0.6>注，如果看不见github上的图片，请增加如下内容至C:\Windows\System32\drivers\etc\hosts文件：<br>
-192.30.255.113    github.com<br>
-151.101.184.133    assets-cdn.github.com<br>
-151.101.184.133    raw.githubusercontent.com<br>
-151.101.184.133    gist.githubusercontent.com<br>
-151.101.184.133    cloud.githubusercontent.com<br>
-151.101.184.133    camo.githubusercontent.com<br>
-151.101.184.133    avatars0.githubusercontent.com<br>
-151.101.184.133    avatars1.githubusercontent.com<br>
-151.101.184.133    avatars2.githubusercontent.com<br>
-151.101.184.133    avatars3.githubusercontent.com<br>
-151.101.184.133    avatars4.githubusercontent.com<br>
-151.101.184.133    avatars5.githubusercontent.com<br>
-151.101.184.133    avatars6.githubusercontent.com<br>
-151.101.184.133    avatars7.githubusercontent.com<br>
-151.101.184.133    avatars8.githubusercontent.com<br></font>
