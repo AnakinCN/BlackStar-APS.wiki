@@ -23,6 +23,6 @@ Contact <a href="mailto:anakin@seeingstones.cn">anakin@seeingstones.cn</a> for l
 <a href="wiki/Contents/Features.md">Features 特性</a><br>
 <a href="wiki/Contents/Concepts.md">Concepts 概念</a><br>
 <a href="wiki/Contents/Components.md">Components & nuget 组件以及nuget</a><br>
-<a href="wiki/Contents/Whitepaper.md">Whitepaper 白皮书下载</a><br>
+<a href="wiki/Contents/Whitepaper">Whitepaper 白皮书下载</a><br>
 </p>
 
