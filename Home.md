@@ -19,10 +19,10 @@ Contact <a href="mailto:anakin@seeingstones.cn">anakin@seeingstones.cn</a> for l
 
 <h1 align=Center>------Index 索引------</h1>
 <p align=center>
-<a href="Contents/Overview">Overview 概述</a><br>
-<a href="Contents/Features">Features 特性</a><br>
-<a href="Contents/Concepts">Concepts 概念</a><br>
-<a href="Contents/Components">Components & nuget 组件以及nuget</a><br>
-<a href="Contents/Whitepaper">Whitepaper 白皮书下载</a><br>
+<a href="wiki/Contents/Overview">Overview 概述</a><br>
+<a href="wiki/Contents/Features">Features 特性</a><br>
+<a href="wiki/Contents/Concepts">Concepts 概念</a><br>
+<a href="wiki/Contents/Components">Components & nuget 组件以及nuget</a><br>
+<a href="wiki/Contents/Whitepaper">Whitepaper 白皮书下载</a><br>
 </p>
 
